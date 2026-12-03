@@ -12,34 +12,38 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
   
 ## PROCEDURE
+1. First, click on Create Sketch and select the Right Plane 
+<img width="1257" height="696" alt="edmex1" src="https://github.com/user-attachments/assets/382b4e54-829f-430f-997b-2726c34bf2d6" />
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+2. Construct 4 Circles with diameters 66mm,20mm,20mm,32mm along another 4 Concentric Circles of diameters 40mm,14mm,10mm,20mm respectively.
+   <img width="1233" height="713" alt="edm1" src="https://github.com/user-attachments/assets/7ab52ddb-169b-4fc6-8a08-083813108c82" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+3. Draw Circles of diameter 128mm and 20mm and using the tangent option join it to the main diagram such that we obtain a proper outline.
+   <img width="998" height="817" alt="edm1" src="https://github.com/user-attachments/assets/8cdbe4bf-8e13-41d9-8909-466db9848ec4" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+4. Using the trim option, trim the unwanted part of the outline circles.
+   <img width="1000" height="842" alt="edm1" src="https://github.com/user-attachments/assets/e7b635f5-4326-476b-9def-753e63c6da73" />
+   
+5. Similarly draw two more circles of diameter 40mm and 20mm and by the same method join these circles to the main diagram and trim off the unwanted portions. 
+   <img width="998" height="817" alt="edm1" src="https://github.com/user-attachments/assets/f7ddda5d-cda5-4e6f-970f-9940178f3de3" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+6. Using the mirror tool select the required objects and the axis along which the mirroring must be done and create the symmetric other side of the diagram and complete the process. 
+   <img width="1337" height="872" alt="edm1" src="https://github.com/user-attachments/assets/59fd017b-e2b8-4ec7-b6ee-5e581cae9e89" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+7. Create another circle and place it along the circumference of the main circle and trim the unwanted portion according to the diagram.
+   <img width="930" height="831" alt="edm1" src="https://github.com/user-attachments/assets/bcd3d9ac-936f-4f91-ab02-b0240dc4a211" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+8. Using the Circular Pattern tool, create the required pattern by selecting the required object and centre point of reference.
+   <img width="1022" height="797" alt="edm1" src="https://github.com/user-attachments/assets/40abd7ec-646c-49a8-b2e3-b15e5999c9be" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+9. Complete the Diagram in such a manner and finish sketch
+   <img width="712" height="556" alt="edm1" src="https://github.com/user-attachments/assets/59b2b520-05b7-4722-b324-64c111d3d908" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
-
+10. Select the shown parts below and extrude the following parts -40mm.
+    <img width="1328" height="778" alt="edm1" src="https://github.com/user-attachments/assets/1a813ad4-e08d-4f97-9b77-846c37407490" />
 
 ## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+<img width="976" height="625" alt="edm1" src="https://github.com/user-attachments/assets/d8ad7184-794e-4413-b66b-bac3a2185565" />
 
 ## OUTPUT
 <img width="1015" height="715" alt="Screenshot 2026-11-29 222107" src="https://github.com/user-attachments/assets/d03682c8-8c2f-475c-9a54-b2f8e0fa4d03" />
